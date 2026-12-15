@@ -14,7 +14,7 @@ Department of Computer Engineering, Chungbuk National University, Cheongju, Sout
 [![Accepted at WACV 2027](https://img.shields.io/badge/Accepted%20at-WACV%202027-4b44ce.svg?style=for-the-badge)](https://wacv.thecvf.com/)
 
 [![Paper](https://img.shields.io/badge/Paper-Coming%20Soon-lightgrey.svg)](#)
-[![Project Page](https://img.shields.io/badge/Project-Page-cc785c.svg)](https://TODO-owner.github.io/progressive-in-llm-aggregation/)
+[![Project Page](https://img.shields.io/badge/Project-Page-cc785c.svg)](https://issr-cbnu.github.io/progressive-in-llm-aggregation/)
 [![BibTeX](https://img.shields.io/badge/Cite-BibTeX-blue.svg)](#citation)
 [![Python](https://img.shields.io/badge/Python-3.10-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.10-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
@@ -240,7 +240,7 @@ t-SNE of hidden representations from 80 evaluation samples (Qwen-3B, 16 latent q
 ### Installation
 
 ```bash
-git clone https://github.com/TODO-owner/progressive-in-llm-aggregation.git
+git clone https://github.com/ISSR-CBNU/progressive-in-llm-aggregation.git
 cd progressive-in-llm-aggregation
 
 conda create -n inllm-agg python=3.10 -y
