@@ -1,0 +1,17 @@
+_base_: ../base.yaml
+
+task:
+  type: classification
+  num_outputs: 6            # Neutral, Happy, Sad, Angry, Fear, Disgust
+
+data:
+  name: crema_d
+  train: data/crema_d/crema_train_data.h5
+  val: data/crema_d/crema_val_data.h5
+  test: null
+  max_text_len: 128
+  num_workers: 4
+
+train:
+  selection_metric: UA      # unweighted accuracy
+  selection_mode: max

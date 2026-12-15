@@ -1,0 +1,16 @@
+# udiva_v0.5 | 3B-4B | Voxtral -- paper Table 4
+_base_: _dataset.yaml
+
+model:
+  backbone: mistralai/Voxtral-Mini-3B-2507
+  backbone_class: base
+  attn_implementation: null
+  num_queries: 8   # best N_q in the paper; model.num_queries=0 -> baseline
+
+train:
+  batch_size: 8
+
+paper:
+  metric: MSE
+  baseline: 1.059
+  ours: 1.0298

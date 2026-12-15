@@ -1,0 +1,10 @@
+torch>=2.10              # tested: 2.10.0+cu128
+transformers>=4.57      # Ministral 3 checkpoints need a recent release
+peft>=0.10
+h5py
+numpy
+scikit-learn
+pyyaml
+tqdm
+laion-clap
+git+https://github.com/openai/CLIP.git

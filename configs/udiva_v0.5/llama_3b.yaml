@@ -1,0 +1,15 @@
+# udiva_v0.5 | 3B-4B | Llama -- paper Table 4
+_base_: _dataset.yaml
+
+model:
+  backbone: meta-llama/Llama-3.2-3B
+  backbone_class: auto
+  num_queries: 16   # best N_q in the paper; model.num_queries=0 -> baseline
+
+train:
+  batch_size: 8
+
+paper:
+  metric: MSE
+  baseline: 1.0701
+  ours: 1.048

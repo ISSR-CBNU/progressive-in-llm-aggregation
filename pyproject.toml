@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inllm-agg"
+version = "1.0.0"
+description = "Progressive In-LLM Multimodal Aggregation for Affective Computing (WACV 2027)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Taewan Kim" }, { name = "Xu Qiu" }, { name = "Bongjae Kim" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

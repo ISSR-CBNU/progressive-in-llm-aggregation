@@ -1,0 +1,13 @@
+# first_impression_v2 | 7B-8B | Gemma -- paper Table 4
+_base_: _dataset.yaml
+
+model:
+  backbone: google/gemma-7b
+  backbone_class: auto
+  attn_implementation: null
+  num_queries: 32   # best N_q in the paper; model.num_queries=0 -> baseline
+
+paper:
+  metric: 1-MAE
+  baseline: 0.9209
+  ours: 0.9222

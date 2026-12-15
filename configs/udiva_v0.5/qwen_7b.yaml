@@ -1,0 +1,12 @@
+# udiva_v0.5 | 7B-8B | Qwen (Qwen2-7B) -- paper Table 4
+_base_: _dataset.yaml
+
+model:
+  backbone: Qwen/Qwen2-7B
+  backbone_class: auto
+  num_queries: 8   # best N_q in the paper; model.num_queries=0 -> baseline
+
+paper:
+  metric: MSE
+  baseline: 1.0799
+  ours: 1.0073

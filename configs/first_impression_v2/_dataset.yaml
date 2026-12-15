@@ -1,0 +1,18 @@
+_base_: ../base.yaml
+
+task:
+  type: regression          # Big-Five (OCEAN) trait prediction
+  num_outputs: 5            # O, C, E, A, N (labels in [0, 1])
+
+data:
+  name: first_impression_v2
+  train: data/first_impression_v2/fi_train_data.h5
+  val: data/first_impression_v2/fi_val_data.h5
+  test: null
+  max_text_len: 128
+  num_workers: 4
+  swmr: true                # files were written in SWMR mode
+
+train:
+  selection_metric: 1-MAE   # average 1 - MAE over the five OCEAN traits
+  selection_mode: max

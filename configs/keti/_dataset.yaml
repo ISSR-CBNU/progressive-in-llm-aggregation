@@ -1,0 +1,32 @@
+_base_: ../base.yaml
+
+# KETI multimodal personality dataset (Korean speech/transcripts), scene 3
+task:
+  type: regression          # Big-Five (OCEAN) trait prediction
+  num_outputs: 5
+
+data:
+  name: keti
+  train: data/keti/keti_scene3_train.h5
+  val: data/keti/keti_scene3_val.h5
+  test: null
+  max_text_len: 128
+  num_workers: 4
+  swmr: true
+  label_scale: 120          # raw trait scores are divided by 120 -> [0, 1]
+
+model:
+  head_sigmoid: false       # linear output head
+
+optim:
+  lr: 1.0e-6
+  weight_decay: 0.01
+  scheduler: none           # constant learning rate
+
+train:
+  epochs: 30
+  batch_size: 4
+  loss: l1
+  early_stopping_patience: 10
+  selection_metric: 1-MAE
+  selection_mode: max

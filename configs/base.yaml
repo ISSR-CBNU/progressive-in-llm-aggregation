@@ -1,0 +1,36 @@
+# Shared defaults (values used in the original training notebooks)
+
+model:
+  num_queries: 4            # N_q latent queries
+  video_dim: 768            # CLIP ViT-L/14 frame feature
+  audio_dim: 512            # CLAP global feature
+  head_hidden_dim: 512
+  head_dropout: 0.1
+  dtype: bfloat16
+  attn_implementation: eager
+
+encoders:
+  clip: ViT-L/14            # frozen
+  clap_ckpt: null           # frozen; null = default LAION-CLAP checkpoint
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+  modules_to_save: [embed_tokens]   # learn embeddings of the added <V_START>/<V_END>/<A_START>/<A_END>
+
+optim:
+  lr: 1.0e-5
+  weight_decay: 0.01
+  scheduler: cosine         # cosine | none
+  warmup_ratio: 0.1         # linear warm-up, then cosine decay (scheduler: cosine)
+
+train:
+  epochs: 30
+  batch_size: 8
+  grad_clip: 1.0
+  loss: null                # null = ce (classification) / mse (regression); or l1
+  early_stopping_patience: null
+  seed: 0
+  out_root: outputs

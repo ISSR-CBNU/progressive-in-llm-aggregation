@@ -1,0 +1,30 @@
+_base_: ../base.yaml
+
+# UDIVA v0.5 (dyadic interactions), Big-Five self-reported personality
+task:
+  type: regression          # Big-Five (OCEAN) trait prediction
+  num_outputs: 5            # labels in [0, 1]
+
+data:
+  name: udiva_v0.5
+  train: data/udiva_v0.5/udiva_train_data_final.h5
+  val: data/udiva_v0.5/udiva_val_data_final.h5
+  test: null
+  max_text_len: 128
+  num_workers: 4
+  swmr: true
+
+model:
+  head_sigmoid: true
+
+optim:
+  lr: 1.0e-5
+  weight_decay: 0.01
+  scheduler: none           # constant learning rate
+
+train:
+  epochs: 30
+  batch_size: 4
+  loss: mse
+  selection_metric: MSE
+  selection_mode: min

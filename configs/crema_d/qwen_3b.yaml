@@ -1,0 +1,12 @@
+# crema_d | 3B-4B | Qwen -- paper Table 3
+_base_: _dataset.yaml
+
+model:
+  backbone: Qwen/Qwen2.5-3B
+  backbone_class: auto
+  num_queries: 4   # best N_q in the paper; model.num_queries=0 -> baseline
+
+paper:
+  metric: UA
+  baseline: 70.95
+  ours: 73.39

@@ -1,0 +1,19 @@
+# udiva_v0.5 | 3B-4B | Qwen -- paper Table 4
+_base_: _dataset.yaml
+
+model:
+  backbone: Qwen/Qwen2.5-3B
+  backbone_class: auto
+  head_sigmoid: false
+  num_queries: 64   # best N_q in the paper; model.num_queries=0 -> baseline
+
+optim:
+  lr: 1.0e-6           # UDIVA runs with N_q=64 used 1e-6
+
+train:
+  batch_size: 8
+
+paper:
+  metric: MSE
+  baseline: 1.0356
+  ours: 0.9781

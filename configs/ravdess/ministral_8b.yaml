@@ -1,0 +1,13 @@
+# ravdess | 7B-8B | Ministral -- paper Table 3
+_base_: _dataset.yaml
+
+model:
+  backbone: mistralai/Ministral-3-8B-Base-2512
+  backbone_class: mistral3
+  attn_implementation: null
+  num_queries: 8   # best N_q in the paper; model.num_queries=0 -> baseline
+
+paper:
+  metric: UA
+  baseline: 75.22
+  ours: 75.39

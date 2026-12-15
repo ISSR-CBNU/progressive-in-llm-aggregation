@@ -1,0 +1,12 @@
+# ravdess | 3B-4B | Llama -- paper Table 3
+_base_: _dataset.yaml
+
+model:
+  backbone: meta-llama/Llama-3.2-3B
+  backbone_class: auto
+  num_queries: 32   # best N_q in the paper; model.num_queries=0 -> baseline
+
+paper:
+  metric: UA
+  baseline: 75.11
+  ours: 76.42

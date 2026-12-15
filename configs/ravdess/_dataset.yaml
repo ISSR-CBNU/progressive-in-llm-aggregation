@@ -1,0 +1,17 @@
+_base_: ../base.yaml
+
+task:
+  type: classification
+  num_outputs: 8            # the eight RAVDESS emotion categories
+
+data:
+  name: ravdess
+  train: data/ravdess/ravdess_train_data.h5
+  val: data/ravdess/ravdess_val_data.h5
+  test: null
+  max_text_len: 128
+  num_workers: 4
+
+train:
+  selection_metric: UA      # unweighted accuracy
+  selection_mode: max

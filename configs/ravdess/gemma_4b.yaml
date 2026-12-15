@@ -1,0 +1,13 @@
+# ravdess | 3B-4B | Gemma -- paper Table 3
+_base_: _dataset.yaml
+
+model:
+  backbone: google/gemma-3-4b-pt
+  backbone_class: auto
+  attn_implementation: null
+  num_queries: 8   # best N_q in the paper; model.num_queries=0 -> baseline
+
+paper:
+  metric: UA
+  baseline: 74.55
+  ours: 77.38
