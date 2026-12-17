@@ -263,7 +263,7 @@ This repository does **not** redistribute any dataset. Please obtain each datase
 | RAVDESS | Emotion (8 classes) | [Zenodo](https://zenodo.org/records/1188976) | CC BY-NC-SA 4.0; public download | [Livingstone & Russo, PLoS ONE 2018](https://doi.org/10.1371/journal.pone.0196391) |
 | First Impression v2 | Personality (Big-Five) | [ChaLearn LAP](https://chalearnlap.cvc.uab.cat/dataset/24/description/) | Download after signing in to the ChaLearn LAP portal; see the portal for terms of use | [Ponce-López et al., ECCVW 2016](https://doi.org/10.1007/978-3-319-49409-8_32) · [Escalante et al., IEEE TAC 2022](https://dspace.library.uu.nl/handle/1874/430282) |
 | UDIVA v0.5 | Personality (Big-Five) | [ChaLearn LAP](https://chalearnlap.cvc.uab.cat/dataset/41/description/) | On request, after signing the UDIVA v0.5 Dataset License; academic and non-commercial research only, no redistribution | [Palmero et al., WACVW 2021](https://openaccess.thecvf.com/content/WACV2021W/HBU/html/Palmero_Context-Aware_Personality_Inference_in_Dyadic_Scenarios_Introducing_the_UDIVA_Dataset_WACVW_2021_paper.html) |
-| KETI | Personality (Big-Five) | – | Private dataset, not publicly available | – |
+| KETI | Personality (Big-Five) | – | Private dataset, not publicly available |  [KIPS Transactions (KCI), 2025](https://koreascience.or.kr/article/JAKO202526064829241.page) |
 
 ### Training
 
