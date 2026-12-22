@@ -131,30 +131,30 @@ All experiments are conducted with three different random seeds, and the mean pe
 Main emotion recognition results in UA (%). The best-performing latent-query configuration is shown for each backbone, with the number of latent queries in parentheses; **bold** marks the best result per dataset.
 
 | Scale | Backbone | CREMA-D Base | CREMA-D Ours (N<sub>q</sub>) | RAVDESS Base | RAVDESS Ours (N<sub>q</sub>) |
-|---|---|---|---|---|---|
+|:---:|:---|---:|---:|---:|---:|
 | 3B–4B | Qwen | 70.95 | 73.39 (4) | 76.04 | 78.22 (4) |
-| | Llama | 71.44 | 73.07 (4) | 75.11 | 76.42 (32) |
-| | Voxtral | 67.54 | 72.59 (16) | 75.43 | 77.29 (16) |
-| | Gemma | 71.65 | 73.20 (16) | 74.55 | 77.38 (8) |
+| 3B–4B | Llama | 71.44 | 73.07 (4) | 75.11 | 76.42 (32) |
+| 3B–4B | Voxtral | 67.54 | 72.59 (16) | 75.43 | 77.29 (16) |
+| 3B–4B | Gemma | 71.65 | 73.20 (16) | 74.55 | 77.38 (8) |
 | 7B–8B | Qwen | 71.29 | 73.52 (4) | 76.47 | 79.44 (8) |
-| | Llama | 72.03 | 73.13 (4) | 73.36 | 78.07 (32) |
-| | Ministral | 68.16 | **74.56** (8) | 75.22 | 75.39 (8) |
-| | Gemma | 65.43 | 73.38 (8) | 77.46 | **79.45** (4) |
+| 7B–8B | Llama | 72.03 | 73.13 (4) | 73.36 | 78.07 (32) |
+| 7B–8B | Ministral | 68.16 | **74.56** (8) | 75.22 | 75.39 (8) |
+| 7B–8B | Gemma | 65.43 | 73.38 (8) | 77.46 | **79.45** (4) |
 
 ### Personality recognition
 
 Main personality recognition results. The best-performing latent-query configuration is shown for each backbone, with the number of latent queries in parentheses; **bold** marks the best result per dataset.
 
-| Scale | Backbone | First Impression v2 Baseline (1 − MAE ↑) | First Impression v2 Ours (N<sub>q</sub>) | KETI Baseline (1 − MAE ↑) | KETI Ours (N<sub>q</sub>) | UDIVA v0.5 Baseline (MSE ↓) | UDIVA v0.5 Ours (N<sub>q</sub>) |
-|---|---|---|---|---|---|---|---|
+| Scale | Backbone | First Impression v2 Base (1 − MAE ↑) | First Impression v2 Ours (N<sub>q</sub>) | KETI Base (1 − MAE ↑) | KETI Ours (N<sub>q</sub>) | UDIVA v0.5 Base (MSE ↓) | UDIVA v0.5 Ours (N<sub>q</sub>) |
+|:---:|:---|---:|---:|---:|---:|---:|---:|
 | 3B–4B | Qwen | 0.9208 | 0.9217 (64) | 0.9105 | **0.9145** (8) | 1.0356 | **0.9781** (64) |
-| | Llama | 0.9193 | 0.9216 (32) | 0.9093 | 0.9106 (8) | 1.0701 | 1.0480 (16) |
-| | Voxtral | 0.9189 | 0.9217 (16/32) | 0.9084 | 0.9118 (8) | 1.0590 | 1.0298 (8) |
-| | Gemma | 0.9203 | 0.9215 (32) | 0.9103 | 0.9120 (8) | 1.0482 | 1.0203 (4) |
+| 3B–4B | Llama | 0.9193 | 0.9216 (32) | 0.9093 | 0.9106 (8) | 1.0701 | 1.0480 (16) |
+| 3B–4B | Voxtral | 0.9189 | 0.9217 (16/32) | 0.9084 | 0.9118 (8) | 1.0590 | 1.0298 (8) |
+| 3B–4B | Gemma | 0.9203 | 0.9215 (32) | 0.9103 | 0.9120 (8) | 1.0482 | 1.0203 (4) |
 | 7B–8B | Qwen | 0.9207 | 0.9216 (16/64) | 0.9093 | 0.9117 (8) | 1.0799 | 1.0073 (8) |
-| | Llama | 0.9202 | 0.9215 (16) | 0.9116 | 0.9130 (8) | 1.0397 | 1.0297 (8) |
-| | Ministral | 0.9207 | 0.9216 (64) | 0.9107 | 0.9130 (16) | 1.0583 | 1.0075 (4) |
-| | Gemma | 0.9209 | **0.9222** (32) | 0.9102 | 0.9129 (8) | 1.0728 | 1.0693 (4) |
+| 7B–8B | Llama | 0.9202 | 0.9215 (16) | 0.9116 | 0.9130 (8) | 1.0397 | 1.0297 (8) |
+| 7B–8B | Ministral | 0.9207 | 0.9216 (64) | 0.9107 | 0.9130 (16) | 1.0583 | 1.0075 (4) |
+| 7B–8B | Gemma | 0.9209 | **0.9222** (32) | 0.9102 | 0.9129 (8) | 1.0728 | 1.0693 (4) |
 
 ### More results
 
